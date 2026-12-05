@@ -1,0 +1,2 @@
+# HnSLegendsDex
+DEX Sav Reader
